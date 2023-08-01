@@ -1,17 +1,72 @@
-Seedhammer is an amazing community contribution, and I would strongly suggest you support them.
+[Seedhammer](https://www.seedhammer.com) is an amazing community [contribution](https://github.com/seedhammer/seedhammer/), and I would strongly suggest you support them.  Please smash the like button and [subscribe](https://www.twitter.com/SeedHammer).
 
-Here are my notes on building a DIY Seedhammer, which is a Chinese Markingway CNC engraver, which comes with ThorX.
+Here are my draft notes on building a DIY Seedhammer, which is a Chinese Markingway CNC engraver, which comes with ThorX software included.
 
 There are numerous sellers of this engraver on eBay and Aliexpress, in my country by far the cheapest is Vevor which sells thousands of products under its label.
-
-https://www.vevor.com.au/marking-machine-c_10477/electric-metal-engraving-machine-sign-marking-nameplate-dog-tag-200x150-mm-p_010999725411
 
 With the 5% discount coupon "sausage5" this works out to AUD$543.39 = USD$367, with free shipping.
 
 Whilst there is no guarantee that ordering this engraver from eBay or Aliexpress will be compatible with Seedhammer, I can vouch for the Vevor machine's compatibility.
 
-Other requirements :
-Seedsigner + MicroUSB OTG cable + MicroSD card
+### Required components : 
+
+[Vevor](https://www.vevor.com.au/marking-machine-c_10477/electric-metal-engraving-machine-sign-marking-nameplate-dog-tag-200x150-mm-p_010999725411) / Markingway engraving machine 200mm x 150mm
+
+[Polycarbonate sheet](https://www.bunnings.com.au/suntuf-400-x-400-x-12-5mm-clear-palsun-polycarbonate-sheet_p1010485) 400 x 400 x 12.5mm
+
+M3 20mm cap head screws x 7
+
+M3 washers x 6
+
+M3 nut
+
+[M3 1.5mm head 14mm screws](https://www.aliexpress.com/item/1005002224616407.html) x 6
+
+[M5-M3 threaded inserts 12mm length](https://www.aliexpress.com/item/1005004714510869.html) x 6
+
+M2 hex key
+
+[M5 tap](https://www.aliexpress.com/item/32907060618.html) suitable for polycarb
+
+### Recommended additions : 
+
+M3 nyloc nuts
+
+Spare M3 nuts
+
+2.5, 3mm, 4mm drill bits
+
+[Dremel + drillpress stand](https://www.dremel.com/us/en/p/220-01-26150220aa) or similar (I used a Proxxon)
+
+Table saw (for cutting the polycarbonate)
+
+Hand held power drill if your dremel/proxxon collet is too small for the 4mm drill bit
+
+Sharpie marker
+
+Automatic centre punch
+
+Bondhus T handle M3 hex key
+
+### Other requirements :
+
+Seedsigner
+
+MicroUSB OTG adapter (must be narrow)
+- [Official Pi adapter](https://thepihut.com/products/micro-usb-otg-adapter-for-raspberry-pi-zero)
+- [Orico adapter](https://www.aliexpress.com/item/33039884466.html)
+
+MicroSD card x 2
+
+MicroSD (+/- SD adapter) Reader for your computer
+
+Balana etcher (for Seedhammer and Seedsigner ISOs)
+
+Windows 10/11 PC or windows VM
+
+ThorX softwware
+
+### Getting started
 
 Provided you can find a PiZero 1.3 with headers preferable over PiZeroW which has WiFi/BT, you'll need a 3D printed enclosure and joystick, wave share screen and PiZero camera.
 
@@ -33,11 +88,28 @@ Windows compatibility
 Run as administrator
 FT driver
 
-Seedhammer give the mount coordinates, once you've installed your polycarb deck, make 6 x ThorX circles 0.5x0.5 at coordinates :
+Seedhammer give the mount coordinates, once you've installed your polycarb deck, make 6 circles of 0.5mm x 0.5mm centred on coordinates :
+100,3
+179,3
+100,52
+179,52
+100,131
+179,131
 
-And run, this should give you 6 circles matching up with SH01/02/03 plates.
+And run, this should give you 6 circles matching up with SH01/02/03 plate mounting holes
 
+I then unmounted the polycarb deck from the Vevor, and used my mini drillpress these from 2.5mm, 3mm and 4mm (the proxxon collet could not for the 4mm drill bit, so I did this with a handheld power drill).  Between each upsize I tested with the SH03 plate on top to confirm the holes were perfectly centred.
 
+I then used an M5 tap and grip to hand tap the 6 mounting holes. (Beware if using a metal tap instead of a spiral tap, the heat will melt the chips such that you risk stripping out your new threads when backing out the tap)
 
+Next I loaded a M3 nut on a 20mm cap head screw, followed by the M5-M3 12mm threaded insert.  For each mounting hole carefully use a Bondhus T handle hex key to screw in the threaded insert until it is flush.  You should have minimal resistance threading the insert, otherwise your tapped hole is no good, abort.
 
+You want no threaded insert metal at all above the polycarb deck, but equally you don't want to thread too far beyond or the polycarb surface will warp.
 
+Once all six mounting holes are complete, you can reattach the polycarb deck to your Vevor with 6 x 20mm M3 cap head screws (m3 washers underneath recommended)
+
+### Next steps
+
+Congratulations you are now the proud owner of a DIY Seedhammer, one you've assembled yourself from general purpose parts, and allows you to easily inspect for tampering through the clear polycarb deck.
+
+I suggest you head over to [Seedhammer](https://www.seedhammer.com/shop) and order some SH01, SH02 and SH03 packs to get started on your Self Custody Multisig journey, and join the [Seedhammer Telegram community](https://t.me/seedhammercommunity).
