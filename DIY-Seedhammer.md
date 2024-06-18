@@ -27,7 +27,7 @@ M3 nut
 
 M2 hex key
 
-[M5 tap](https://www.aliexpress.com/item/32907060618.html) suitable for polycarb
+[M5 spiral tap](https://www.aliexpress.com/item/32907060618.html) suitable for polycarb
 
 ### Recommended additions : 
 
@@ -47,7 +47,7 @@ Sharpie marker
 
 Automatic centre punch
 
-Bondhus T handle M3 hex key
+[Bondhus T handle](https://bondhus.com/hex-end) M3 hex key
 
 AC Adapter with USB port + USB-to-MicroUSB cable - this is needed to power the PiZero for long (hours) engraving sessions - do not use a USB battery which I've found will shut off after some time when powering a low power draw PiZero.
 
@@ -71,7 +71,7 @@ ThorX softwware
 
 ### Getting started
 
-Provided you can find a PiZero 1.3 with headers preferable over PiZeroW which has WiFi/BT, you'll need a 3D printed enclosure and joystick, wave share screen and PiZero camera.
+Provided you can find a PiZero 1.3 with headers preferable over PiZeroW which has WiFi/BT, you'll need a 3D printed enclosure and joystick, waveshare screen and PiZero camera.
 
 Seedhammer SH0x plates fixation : 
 I don't have welding skills, so I chose to use threaded inserts instead. The steel deck that comes with the engraver is about 3mm thick laminated iron/steel (magnetic).
@@ -93,7 +93,7 @@ Windows compatibility
 Run as administrator
 FT driver
 
-Seedhammer give the mount coordinates, once you've installed your polycarb deck, make 6 circles of 0.5mm x 0.5mm centred on coordinates :
+Seedhammer give the SH03 mounting coordinates, once you've installed your polycarb deck, make 6 circles of 0.5mm x 0.5mm centred on coordinates :
 100,3
 179,3
 100,52
@@ -103,20 +103,20 @@ Seedhammer give the mount coordinates, once you've installed your polycarb deck,
 
 And run, this should give you 6 circles matching up with SH01/02/03 plate mounting holes
 
-I then unmounted the polycarb deck from the Vevor, and used my mini drillpress these from 2.5mm, 3mm and 4mm (the proxxon collet could not for the 4mm drill bit, so I did this with a handheld power drill).  Between each upsize I tested with the SH03 plate on top to confirm the holes were perfectly centred.
+I then unmounted the polycarb deck from the Vevor, and used my mini drillpress these from 2.5mm, 3mm and 4mm (the proxxon collet could not fit the 4mm drill bit, so I did this with a handheld power drill).  Between each upsize I tested with the SH03 plate on top to confirm the holes were perfectly centred.
 
-I then used an M5 tap and grip to hand tap the 6 mounting holes. (Beware if using a metal tap instead of a spiral tap, the heat will melt the chips such that you risk stripping out your new threads when backing out the tap)
+I then used an M5 tap and grip to hand tap the 6 mounting holes. (Beware if using a tap designed for metal instead of a spiral tap, the heat can melt the chips such that you risk stripping out your new threads when backing out the tap)
 
 Next I loaded a M3 nut on a 20mm cap head screw, followed by the M5-M3 12mm threaded insert.  For each mounting hole carefully use a Bondhus T handle hex key to screw in the threaded insert until it is flush.  You should have minimal resistance threading the insert, otherwise your tapped hole is no good, abort.
 
 You want no threaded insert metal at all above the polycarb deck, but equally you don't want to thread too far beyond or the polycarb surface will warp.
 
-Once all six mounting holes are complete, you can reattach the polycarb deck to your Vevor with 6 x 20mm M3 cap head screws (m3 washers underneath recommended)
+Once all six mounting holes are complete, check with a SH03 plate and if it's perfect, you can reattach the polycarb deck to your Vevor with 6 x 20mm M3 cap head screws (m3 washers underneath recommended) into the Vevor's aluminium frame.
 
-Edit : Before reattaching the polycarb deck, I suggest that you tighten all 4 screws for the Red USB control board.  I found that after engraving a couple of plates these screws came completely undone and most were loose parts inside the engraver.  You'll need a long narrow screwdriver to reach the rear 4 screws of the PCB which you access through the holes in the blue metal enclosure at the rear.  This Red PCB is  sitting on posts, I found one of the post securing screws (M3) coming through the bottom of the engraver had worked itself undone and was lost, I would suggest you also check that these are tight after each engraving session.
+Edit : Before reattaching the polycarb deck, I suggest that you tighten all 4 screws for the Red USB control board.  I found that after engraving a couple of plates these screws came completely undone and most were loose parts inside the engraver.  You'll need a long narrow screwdriver to reach the rear 2 screws of the PCB which you access through the holes in the blue metal enclosure at the rear.  This Red PCB is  sitting on posts, I found one of the post securing screws (M3) coming through the bottom of the engraver had worked itself undone and was lost, I would suggest you also check that these are tight after each engraving session.
 
 ### Next steps
 
 Congratulations you are now the proud owner of a DIY Seedhammer, one you've assembled yourself from general purpose parts, and allows you to easily inspect for tampering through the clear polycarb deck.
 
-I suggest you head over to [Seedhammer](https://seedhammer.com/shop/cart) and order some SSH02 and SH03 packs to get started on your Self Custody Multisig journey, and join the [Seedhammer Telegram community](https://t.me/seedhammercommunity).
+I suggest you head over to [Seedhammer](https://seedhammer.com/shop/cart) and order some SH02 and SH03 packs to get started on your Self Custody Multisig journey and join the [Seedhammer Telegram community](https://t.me/seedhammercommunity).
