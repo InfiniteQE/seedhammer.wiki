@@ -47,7 +47,7 @@ Sharpie marker
 
 Automatic centre punch
 
-[Bondhus T handle](https://bondhus.com/hex-end) M3 hex key
+[Bondhus T handle](https://bondhus.com/hex-end) hex key (M3 screw should have 2mm hex head)
 
 AC Adapter with USB port + USB-to-MicroUSB cable - this is needed to power the PiZero for long (hours) engraving sessions - do not use a USB battery which I've found will shut off after some time when powering a low power draw PiZero.
 
