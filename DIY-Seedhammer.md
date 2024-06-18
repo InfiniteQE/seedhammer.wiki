@@ -49,6 +49,8 @@ Automatic centre punch
 
 Bondhus T handle M3 hex key
 
+AC Adapter with USB port + USB-to-MicroUSB cable - this is needed to power the PiZero for long (hours) engraving sessions - do not use a USB battery which I've found will shut off after some time when powering a low power draw PiZero.
+
 ### Other requirements :
 
 Seedsigner
