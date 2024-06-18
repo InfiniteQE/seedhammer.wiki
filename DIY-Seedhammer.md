@@ -1,10 +1,11 @@
-[Seedhammer](https://www.seedhammer.com) is an amazing community [contribution](https://github.com/seedhammer/seedhammer/), and I would strongly suggest you support them.  Please smash the like button and [subscribe](https://www.twitter.com/SeedHammer).
+[Seedhammer](https://www.seedhammer.com) is an amazing community [contribution](https://github.com/seedhammer/seedhammer/), and I would strongly suggest you support them.  You can find [Seedhammer on X](https://x.com/SeedHammer).
 
 Here are my draft notes on building a DIY Seedhammer, which is a Chinese Markingway CNC engraver, which comes with ThorX software included.
 
 There are numerous sellers of this engraver on eBay and Aliexpress, in my country by far the cheapest is Vevor which sells thousands of products under its label.
 
 With the 5% discount coupon "sausage5" this works out to AUD$543.39 = USD$367, with free shipping.
+(Edit : currently AU $664.99 with the 5% off coupon "VVFANS")
 
 Whilst there is no guarantee that ordering this engraver from eBay or Aliexpress will be compatible with Seedhammer, I can vouch for the Vevor machine's compatibility.
 
@@ -60,7 +61,7 @@ MicroSD card x 2
 
 MicroSD (+/- SD adapter) Reader for your computer
 
-Balana etcher (for Seedhammer and Seedsigner ISOs)
+[Balena etcher](https://etcher.balena.io/) (for Seedhammer and Seedsigner ISOs)
 
 Windows 10/11 PC or windows VM
 
@@ -71,13 +72,15 @@ ThorX softwware
 Provided you can find a PiZero 1.3 with headers preferable over PiZeroW which has WiFi/BT, you'll need a 3D printed enclosure and joystick, wave share screen and PiZero camera.
 
 Seedhammer SH0x plates fixation : 
-I don't have welding skills, so I chose to use treaded inserts instead. The steel deck that comes with the engraver is about 3mm thick laminated iron/steel (magnetic).
+I don't have welding skills, so I chose to use threaded inserts instead. The steel deck that comes with the engraver is about 3mm thick laminated iron/steel (magnetic).
 
 I replaced it with a 12.5mm polycarbonate sheet, unscrewed the steel deck and used it as a template for sizing the polycarb and locating the holes.  You'll be best served with a table saw to make straight cuts.
 
 I was conservative with the 6 x m3 deck screws as I didn't want the deck to move, this proved to be impossible to align all holes perfectly without upsizing them, probably not an issue if you use 20mm M3 screws with washers.
 
 Next step is to mark the SH plate holes. The Vevor machine ships with ThorX software on USB, mine was corrupted by the magnets in the box, but Vevor support gave me a download link for ThorX.
+
+Edit : It maybe possible to skip ThorX and use [Seedhammer's Marking tool](https://github.com/seedhammer/seedhammer/blob/main/cmd/markers/main.go) instead
 
 ThorX is closed source windows only software, I would not recommend you use it for for mnemonic seed but is probably fine for non secret information like your XPUB or Wallet descriptors.  I'll leave it up to you whether you ever want to connect your engraver to ThorX after you've used it with Seedhammer to engrave a mnemonic seed.
 
@@ -108,8 +111,10 @@ You want no threaded insert metal at all above the polycarb deck, but equally yo
 
 Once all six mounting holes are complete, you can reattach the polycarb deck to your Vevor with 6 x 20mm M3 cap head screws (m3 washers underneath recommended)
 
+Edit : Before reattaching the polycarb deck, I suggest that you tighten all 4 screws for the Red USB control board.  I found that after engraving a couple of plates these screws came completely undone and most were loose parts inside the engraver.  You'll need a long narrow screwdriver to reach the rear 4 screws of the PCB which you access through the holes in the blue metal enclosure at the rear.  This Red PCB is  sitting on posts, I found one of the post securing screws (M3) coming through the bottom of the engraver had worked itself undone and was lost, I would suggest you also check that these are tight after each engraving session.
+
 ### Next steps
 
 Congratulations you are now the proud owner of a DIY Seedhammer, one you've assembled yourself from general purpose parts, and allows you to easily inspect for tampering through the clear polycarb deck.
 
-I suggest you head over to [Seedhammer](https://www.seedhammer.com/shop) and order some SH01, SH02 and SH03 packs to get started on your Self Custody Multisig journey, and join the [Seedhammer Telegram community](https://t.me/seedhammercommunity).
+I suggest you head over to [Seedhammer](https://seedhammer.com/shop/cart) and order some SSH02 and SH03 packs to get started on your Self Custody Multisig journey, and join the [Seedhammer Telegram community](https://t.me/seedhammercommunity).
