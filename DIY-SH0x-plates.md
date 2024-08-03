@@ -1,4 +1,4 @@
-I have received great feedback on my DIY Seedhammer wiki page, and one early creator sent me photos of his proof of work with his DIY polycarbonate top Seedhammer with locally produced 3mm Stainless Steel Plates.
+I have received great feedback on my DIY Seedhammer wiki page, and one early maker sent me photos of his proof of work with his DIY polycarbonate top Seedhammer with locally produced 3mm Stainless Steel Plates.
 
 With Fred's release of the [Seedhammer SH0x Plate's Schematics](https://www.thingiverse.com/thing:6635265) I was inspired to find a local engineering firm to laser cut plates for me.
 
@@ -18,10 +18,15 @@ I still have to deburring work to do, so this DIY is really only suitable if you
 
 I intend to store my hammered plates as a sandwich - whether 2mm protective plates externally like Coldbit, or a 3 x 4mm sandwich 🤔
 
+Update : the deburring is absolutely necessary, each SH0x plate has a laser starting point around the periphery that has both a tab notch and a degree of melted steel slag spur.  To a lesser extent there is also a small amount of melt slag for each of the mounting holes.  This step should be done first !
+
+Using [this handheld chainsaw blade sharpener](https://www.ozito.com.au/p/3000353-opcs-036/) I first removed the periphery melted spur, then partially flattened the tab notch, then did some minor touchup around the mounting holes.  This took me about 3 hours to do 36 plates.
+
+Next I burnished each surface of the plates, then stacked 18 plates on their sides, [clamped](https://www.bunnings.com.au/irwin-300mm-quick-grip-mini-clamp-2-pack_p0215574) and ran the burnisher over each side (to even the appearance, and to blend the tab notch). 
+
 How it started
 
 ![Setup3x3](https://github.com/user-attachments/assets/8ab4c8eb-3279-4f4b-9919-3c6f6e86282b)
 
 Post burnishing
-
 ![80grit](https://github.com/user-attachments/assets/bd30ebf7-8dc8-4cac-8877-b0cc85fea94d)
